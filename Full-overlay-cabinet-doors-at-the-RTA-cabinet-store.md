@@ -1,0 +1,3 @@
+No doubt kitchen doors having updated models are more stylish and modern as compare to old ones. Because in this style the door face completely covers the [kitchen cabinet](http://www.vets4vets.us/basics-kitchen-cabinet-hardware/) box and not only its opening. But this style doesn’t give a clumsy look as face frame and hinges both are hidden. This style of cabinets has more space inside them. But this style requires more effort in manufacturing and strengthening the knobs. So this style has increased manufacturing cost.
+
+            
